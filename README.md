@@ -49,7 +49,7 @@ It demonstrates data handling, distance computation, random sampling, and statis
 ## ⚙️ **How to Run**
 1. Clone this repository:
    ```bash
-
+https://github.com/meet-2621/Data_Science_Tasks_Iris_and_Student_Analysis.ipynb
 Open the notebook:jupyter notebook Data_Science_Tasks_Iris_and_Student_Analysis.ipynb
 Run each cell step by step to view outputs.
 Enter values when prompted in the distance calculation sections.
